@@ -1,0 +1,453 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2325pt" height="1458pt" viewBox="0.00 0.00 2324.71 1458.48">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1454.48)">
+<title>ChatApplication</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-1454.48 2320.71,-1454.48 2320.71,4 -4,4"/>
+<!-- Start -->
+<g id="node1" class="node">
+<title>Start</title>
+<ellipse fill="lightgreen" stroke="black" cx="711.34" cy="-1432.48" rx="49.68" ry="18"/>
+<text text-anchor="middle" x="711.34" y="-1428.28" font-family="Arial" font-size="14.00">Bắt đầu</text>
+</g>
+<!-- InitClient -->
+<g id="node2" class="node">
+<title>InitClient</title>
+<ellipse fill="lightblue" stroke="black" cx="711.34" cy="-1348.07" rx="136.73" ry="29.42"/>
+<text text-anchor="middle" x="711.34" y="-1352.27" font-family="Arial" font-size="14.00">Khởi tạo ChatClient</text>
+<text text-anchor="middle" x="711.34" y="-1335.47" font-family="Arial" font-size="14.00">(Tạo GUI, Thiết lập Styles)</text>
+</g>
+<!-- Start&#45;&gt;InitClient -->
+<g id="edge1" class="edge">
+<title>Start-&gt;InitClient</title>
+<path fill="none" stroke="navy" d="M711.34,-1414C711.34,-1406.71 711.34,-1397.91 711.34,-1389.18"/>
+<polygon fill="navy" stroke="navy" points="714.84,-1389.38 711.34,-1379.38 707.84,-1389.38 714.84,-1389.38"/>
+</g>
+<!-- ShowLogin -->
+<g id="node3" class="node">
+<title>ShowLogin</title>
+<ellipse fill="lightblue" stroke="black" cx="711.34" cy="-1252.23" rx="175.27" ry="29.42"/>
+<text text-anchor="middle" x="711.34" y="-1256.43" font-family="Arial" font-size="14.00">Hiển thị Màn hình Đăng nhập</text>
+<text text-anchor="middle" x="711.34" y="-1239.63" font-family="Arial" font-size="14.00">(Nhập Tên, Nút Đăng nhập/Đăng ký)</text>
+</g>
+<!-- InitClient&#45;&gt;ShowLogin -->
+<g id="edge2" class="edge">
+<title>InitClient-&gt;ShowLogin</title>
+<path fill="none" stroke="navy" d="M711.34,-1318.4C711.34,-1310.47 711.34,-1301.72 711.34,-1293.27"/>
+<polygon fill="navy" stroke="navy" points="714.84,-1293.56 711.34,-1283.56 707.84,-1293.56 714.84,-1293.56"/>
+</g>
+<!-- UserAction -->
+<g id="node4" class="node">
+<title>UserAction</title>
+<polygon fill="lightyellow" stroke="black" points="598.34,-1185.82 399.77,-1167.82 598.34,-1149.82 796.9,-1167.82 598.34,-1185.82"/>
+<text text-anchor="middle" x="598.34" y="-1163.62" font-family="Arial" font-size="14.00">Người dùng chọn hành động</text>
+</g>
+<!-- ShowLogin&#45;&gt;UserAction -->
+<g id="edge3" class="edge">
+<title>ShowLogin-&gt;UserAction</title>
+<path fill="none" stroke="navy" d="M672.76,-1223.1C658.32,-1212.57 642.14,-1200.77 628.56,-1190.86"/>
+<polygon fill="navy" stroke="navy" points="630.99,-1188.3 620.85,-1185.24 626.87,-1193.96 630.99,-1188.3"/>
+</g>
+<!-- Login -->
+<g id="node5" class="node">
+<title>Login</title>
+<ellipse fill="lightblue" stroke="black" cx="419.34" cy="-1067.6" rx="112.01" ry="29.42"/>
+<text text-anchor="middle" x="419.34" y="-1071.8" font-family="Arial" font-size="14.00">Nhấn Đăng nhập</text>
+<text text-anchor="middle" x="419.34" y="-1055" font-family="Arial" font-size="14.00">Nhập Tên người dùng</text>
+</g>
+<!-- UserAction&#45;&gt;Login -->
+<g id="edge4" class="edge">
+<title>UserAction-&gt;Login</title>
+<path fill="none" stroke="navy" d="M571.15,-1151.9C546.17,-1138.2 508.35,-1117.44 476.7,-1100.08"/>
+<polygon fill="navy" stroke="navy" points="478.45,-1097.04 467.99,-1095.3 475.08,-1103.18 478.45,-1097.04"/>
+<text text-anchor="middle" x="561.63" y="-1119.22" font-family="Times,serif" font-size="14.00">Đăng nhập</text>
+</g>
+<!-- Register -->
+<g id="node6" class="node">
+<title>Register</title>
+<ellipse fill="lightblue" stroke="black" cx="661.34" cy="-1067.6" rx="112.01" ry="29.42"/>
+<text text-anchor="middle" x="661.34" y="-1071.8" font-family="Arial" font-size="14.00">Nhấn Đăng ký</text>
+<text text-anchor="middle" x="661.34" y="-1055" font-family="Arial" font-size="14.00">Nhập Tên người dùng</text>
+</g>
+<!-- UserAction&#45;&gt;Register -->
+<g id="edge5" class="edge">
+<title>UserAction-&gt;Register</title>
+<path fill="none" stroke="navy" d="M608.74,-1150.6C616.5,-1138.51 627.41,-1121.49 637.29,-1106.09"/>
+<polygon fill="navy" stroke="navy" points="640,-1108.35 642.45,-1098.05 634.1,-1104.57 640,-1108.35"/>
+<text text-anchor="middle" x="652.59" y="-1119.22" font-family="Times,serif" font-size="14.00">Đăng ký</text>
+</g>
+<!-- ConnectServer -->
+<g id="node7" class="node">
+<title>ConnectServer</title>
+<ellipse fill="lightblue" stroke="black" cx="564.34" cy="-983.19" rx="99.05" ry="18"/>
+<text text-anchor="middle" x="564.34" y="-978.99" font-family="Arial" font-size="14.00">Kết nối đến Server</text>
+</g>
+<!-- Login&#45;&gt;ConnectServer -->
+<g id="edge6" class="edge">
+<title>Login-&gt;ConnectServer</title>
+<path fill="none" stroke="navy" d="M465.21,-1040.53C484.54,-1029.54 506.79,-1016.9 525.31,-1006.37"/>
+<polygon fill="navy" stroke="navy" points="526.89,-1009.5 533.85,-1001.51 523.43,-1003.41 526.89,-1009.5"/>
+</g>
+<!-- Register&#45;&gt;ConnectServer -->
+<g id="edge7" class="edge">
+<title>Register-&gt;ConnectServer</title>
+<path fill="none" stroke="navy" d="M629.04,-1039.16C617.38,-1029.26 604.32,-1018.16 593,-1008.54"/>
+<polygon fill="navy" stroke="navy" points="595.39,-1005.98 585.5,-1002.17 590.86,-1011.31 595.39,-1005.98"/>
+</g>
+<!-- SendLogin -->
+<g id="node8" class="node">
+<title>SendLogin</title>
+<ellipse fill="lightblue" stroke="black" cx="442.34" cy="-894.39" rx="120.54" ry="18"/>
+<text text-anchor="middle" x="442.34" y="-890.19" font-family="Arial" font-size="14.00">Gửi Yêu cầu Đăng nhập</text>
+</g>
+<!-- ConnectServer&#45;&gt;SendLogin -->
+<g id="edge8" class="edge">
+<title>ConnectServer-&gt;SendLogin</title>
+<path fill="none" stroke="navy" d="M535.71,-965.6C526.47,-959.99 516.27,-953.53 507.23,-947.19 495.15,-938.72 482.36,-928.74 471.35,-919.81"/>
+<polygon fill="navy" stroke="navy" points="473.7,-917.22 463.75,-913.58 469.27,-922.63 473.7,-917.22"/>
+<text text-anchor="middle" x="554.28" y="-934.59" font-family="Times,serif" font-size="14.00">Nếu Đăng nhập</text>
+</g>
+<!-- SendRegister -->
+<g id="node9" class="node">
+<title>SendRegister</title>
+<ellipse fill="lightblue" stroke="black" cx="687.34" cy="-894.39" rx="106.57" ry="18"/>
+<text text-anchor="middle" x="687.34" y="-890.19" font-family="Arial" font-size="14.00">Gửi Yêu cầu Đăng ký</text>
+</g>
+<!-- ConnectServer&#45;&gt;SendRegister -->
+<g id="edge9" class="edge">
+<title>ConnectServer-&gt;SendRegister</title>
+<path fill="none" stroke="navy" d="M588.34,-965.25C607.05,-952.04 633.25,-933.56 653.99,-918.92"/>
+<polygon fill="navy" stroke="navy" points="656,-921.79 662.15,-913.16 651.96,-916.07 656,-921.79"/>
+<text text-anchor="middle" x="675.16" y="-934.59" font-family="Times,serif" font-size="14.00">Nếu Đăng ký</text>
+</g>
+<!-- ReceiveResponse -->
+<g id="node10" class="node">
+<title>ReceiveResponse</title>
+<polygon fill="lightyellow" stroke="black" points="671.34,-839.39 554.01,-821.39 671.34,-803.39 788.66,-821.39 671.34,-839.39"/>
+<text text-anchor="middle" x="671.34" y="-817.19" font-family="Arial" font-size="14.00">Nhận Phản hồi</text>
+</g>
+<!-- SendLogin&#45;&gt;ReceiveResponse -->
+<g id="edge10" class="edge">
+<title>SendLogin-&gt;ReceiveResponse</title>
+<path fill="none" stroke="navy" d="M493.16,-877.63C531.9,-865.62 584.89,-849.19 623,-837.37"/>
+<polygon fill="navy" stroke="navy" points="623.86,-840.77 632.38,-834.47 621.79,-834.09 623.86,-840.77"/>
+</g>
+<!-- SendRegister&#45;&gt;ReceiveResponse -->
+<g id="edge11" class="edge">
+<title>SendRegister-&gt;ReceiveResponse</title>
+<path fill="none" stroke="navy" d="M683.46,-876.2C681.69,-868.32 679.54,-858.79 677.55,-849.95"/>
+<polygon fill="navy" stroke="navy" points="681.01,-849.39 675.4,-840.4 674.18,-850.93 681.01,-849.39"/>
+</g>
+<!-- Success -->
+<g id="node11" class="node">
+<title>Success</title>
+<ellipse fill="lightgreen" stroke="black" cx="665.34" cy="-721.17" rx="62.03" ry="18"/>
+<text text-anchor="middle" x="665.34" y="-716.97" font-family="Arial" font-size="14.00">Thành công</text>
+</g>
+<!-- ReceiveResponse&#45;&gt;Success -->
+<g id="edge12" class="edge">
+<title>ReceiveResponse-&gt;Success</title>
+<path fill="none" stroke="navy" d="M668.29,-803.35C667.4,-797.66 666.54,-791.27 666.07,-785.39 665.17,-774.18 664.87,-761.82 664.84,-751.02"/>
+<polygon fill="navy" stroke="navy" points="668.34,-751.17 664.89,-741.16 661.34,-751.14 668.34,-751.17"/>
+<text text-anchor="middle" x="699.7" y="-772.79" font-family="Times,serif" font-size="14.00">Thành công</text>
+</g>
+<!-- Failure -->
+<g id="node12" class="node">
+<title>Failure</title>
+<ellipse fill="salmon" stroke="black" cx="821.34" cy="-721.17" rx="72.38" ry="29.42"/>
+<text text-anchor="middle" x="821.34" y="-725.37" font-family="Arial" font-size="14.00">Thất bại</text>
+<text text-anchor="middle" x="821.34" y="-708.57" font-family="Arial" font-size="14.00">Hiển thị Lỗi</text>
+</g>
+<!-- ReceiveResponse&#45;&gt;Failure -->
+<g id="edge13" class="edge">
+<title>ReceiveResponse-&gt;Failure</title>
+<path fill="none" stroke="navy" d="M696.76,-806.89C708.12,-800.64 721.58,-792.93 733.34,-785.39 744.04,-778.52 746.19,-776.02 756.5,-768.59 763.15,-763.8 770.18,-758.75 777.06,-753.81"/>
+<polygon fill="navy" stroke="navy" points="779,-756.74 785.09,-748.07 774.92,-751.05 779,-756.74"/>
+<text text-anchor="middle" x="783.92" y="-772.79" font-family="Times,serif" font-size="14.00">Thất bại</text>
+</g>
+<!-- ShowMain -->
+<g id="node13" class="node">
+<title>ShowMain</title>
+<ellipse fill="lightblue" stroke="black" cx="665.34" cy="-625.34" rx="133.47" ry="29.42"/>
+<text text-anchor="middle" x="665.34" y="-629.54" font-family="Arial" font-size="14.00">Hiển thị Giao diện Chính</text>
+<text text-anchor="middle" x="665.34" y="-612.74" font-family="Arial" font-size="14.00">(Sidebar, Khu vực Chat)</text>
+</g>
+<!-- Success&#45;&gt;ShowMain -->
+<g id="edge14" class="edge">
+<title>Success-&gt;ShowMain</title>
+<path fill="none" stroke="navy" d="M665.34,-702.96C665.34,-692.75 665.34,-679.36 665.34,-666.63"/>
+<polygon fill="navy" stroke="navy" points="668.84,-666.75 665.34,-656.75 661.84,-666.75 668.84,-666.75"/>
+</g>
+<!-- Failure&#45;&gt;ShowLogin -->
+<g id="edge15" class="edge">
+<title>Failure-&gt;ShowLogin</title>
+<path fill="none" stroke="navy" d="M823.13,-750.95C824.19,-770.52 825.34,-797.01 825.34,-820.39 825.34,-1168.82 825.34,-1168.82 825.34,-1168.82 825.34,-1190.24 811.95,-1206.66 794.36,-1218.98"/>
+<polygon fill="navy" stroke="navy" points="792.65,-1215.92 786.1,-1224.25 796.41,-1221.83 792.65,-1215.92"/>
+<text text-anchor="middle" x="849.25" y="-978.99" font-family="Times,serif" font-size="14.00">Thử lại</text>
+</g>
+<!-- UserSelect -->
+<g id="node14" class="node">
+<title>UserSelect</title>
+<polygon fill="lightyellow" stroke="black" points="541.34,-547.51 414.9,-529.51 541.34,-511.51 667.77,-529.51 541.34,-547.51"/>
+<text text-anchor="middle" x="541.34" y="-525.31" font-family="Arial" font-size="14.00">Chọn Hành động</text>
+</g>
+<!-- ShowMain&#45;&gt;UserSelect -->
+<g id="edge16" class="edge">
+<title>ShowMain-&gt;UserSelect</title>
+<path fill="none" stroke="navy" d="M628.8,-596.7C610,-582.46 587.41,-565.37 569.89,-552.12"/>
+<polygon fill="navy" stroke="navy" points="572.04,-549.35 561.95,-546.11 567.81,-554.93 572.04,-549.35"/>
+</g>
+<!-- ListenThread -->
+<g id="node24" class="node">
+<title>ListenThread</title>
+<ellipse fill="lightblue" stroke="black" cx="831.34" cy="-529.51" rx="104.88" ry="29.42"/>
+<text text-anchor="middle" x="831.34" y="-533.71" font-family="Arial" font-size="14.00">Lắng nghe Tin nhắn</text>
+<text text-anchor="middle" x="831.34" y="-516.91" font-family="Arial" font-size="14.00">(Luồng nền)</text>
+</g>
+<!-- ShowMain&#45;&gt;ListenThread -->
+<g id="edge27" class="edge">
+<title>ShowMain-&gt;ListenThread</title>
+<path fill="none" stroke="navy" d="M712.9,-597.45C732.5,-586.38 755.34,-573.47 775.7,-561.96"/>
+<polygon fill="navy" stroke="navy" points="777.18,-565.14 784.16,-557.18 773.73,-559.05 777.18,-565.14"/>
+</g>
+<!-- ContactsTab -->
+<g id="node15" class="node">
+<title>ContactsTab</title>
+<ellipse fill="lightblue" stroke="black" cx="132.34" cy="-417.88" rx="132.34" ry="29.42"/>
+<text text-anchor="middle" x="132.34" y="-422.08" font-family="Arial" font-size="14.00">Tab Danh bạ</text>
+<text text-anchor="middle" x="132.34" y="-405.28" font-family="Arial" font-size="14.00">(Thêm/Xóa Bạn, Mở Chat)</text>
+</g>
+<!-- UserSelect&#45;&gt;ContactsTab -->
+<g id="edge17" class="edge">
+<title>UserSelect-&gt;ContactsTab</title>
+<path fill="none" stroke="navy" d="M498.72,-517.09C434.73,-499.93 312.18,-467.08 226.51,-444.12"/>
+<polygon fill="navy" stroke="navy" points="227.49,-440.76 216.92,-441.55 225.68,-447.52 227.49,-440.76"/>
+<text text-anchor="middle" x="386.99" y="-469.49" font-family="Times,serif" font-size="14.00">Danh bạ</text>
+</g>
+<!-- GroupsTab -->
+<g id="node16" class="node">
+<title>GroupsTab</title>
+<ellipse fill="lightblue" stroke="black" cx="459.34" cy="-417.88" rx="176.89" ry="29.42"/>
+<text text-anchor="middle" x="459.34" y="-422.08" font-family="Arial" font-size="14.00">Tab Nhóm</text>
+<text text-anchor="middle" x="459.34" y="-405.28" font-family="Arial" font-size="14.00">(Tạo/Tham gia/Rời Nhóm, Mở Chat)</text>
+</g>
+<!-- UserSelect&#45;&gt;GroupsTab -->
+<g id="edge18" class="edge">
+<title>UserSelect-&gt;GroupsTab</title>
+<path fill="none" stroke="navy" d="M529.59,-512.8C518.63,-498.15 501.85,-475.71 487.44,-456.45"/>
+<polygon fill="navy" stroke="navy" points="490.29,-454.41 481.49,-448.5 484.68,-458.61 490.29,-454.41"/>
+<text text-anchor="middle" x="522.75" y="-469.49" font-family="Times,serif" font-size="14.00">Nhóm</text>
+</g>
+<!-- ChatArea -->
+<g id="node17" class="node">
+<title>ChatArea</title>
+<ellipse fill="lightblue" stroke="black" cx="757.34" cy="-417.88" rx="102.63" ry="29.42"/>
+<text text-anchor="middle" x="757.34" y="-422.08" font-family="Arial" font-size="14.00">Khu vực Chat</text>
+<text text-anchor="middle" x="757.34" y="-405.28" font-family="Arial" font-size="14.00">(Gửi Tin nhắn/Tệp)</text>
+</g>
+<!-- UserSelect&#45;&gt;ChatArea -->
+<g id="edge19" class="edge">
+<title>UserSelect-&gt;ChatArea</title>
+<path fill="none" stroke="navy" d="M568.26,-514.85C600.43,-498.51 655.24,-470.7 697.59,-449.2"/>
+<polygon fill="navy" stroke="navy" points="699.11,-452.36 706.44,-444.71 695.94,-446.11 699.11,-452.36"/>
+<text text-anchor="middle" x="675.49" y="-469.49" font-family="Times,serif" font-size="14.00">Chat</text>
+</g>
+<!-- SendMessage -->
+<g id="node18" class="node">
+<title>SendMessage</title>
+<ellipse fill="lightblue" stroke="black" cx="578.34" cy="-268.05" rx="73.49" ry="29.42"/>
+<text text-anchor="middle" x="578.34" y="-272.25" font-family="Arial" font-size="14.00">Gửi Tin nhắn</text>
+<text text-anchor="middle" x="578.34" y="-255.45" font-family="Arial" font-size="14.00">(Riêng/Nhóm)</text>
+</g>
+<!-- ChatArea&#45;&gt;SendMessage -->
+<g id="edge20" class="edge">
+<title>ChatArea-&gt;SendMessage</title>
+<path fill="none" stroke="navy" d="M721.86,-389.92C706.76,-378.27 689.04,-364.38 673.34,-351.46 654.38,-335.88 633.75,-318.09 616.58,-303.04"/>
+<polygon fill="navy" stroke="navy" points="618.9,-300.41 609.08,-296.44 614.28,-305.67 618.9,-300.41"/>
+</g>
+<!-- AttachFile -->
+<g id="node19" class="node">
+<title>AttachFile</title>
+<ellipse fill="lightblue" stroke="black" cx="757.34" cy="-333.46" rx="75.43" ry="18"/>
+<text text-anchor="middle" x="757.34" y="-329.26" font-family="Arial" font-size="14.00">Đính kèm Tệp</text>
+</g>
+<!-- ChatArea&#45;&gt;AttachFile -->
+<g id="edge21" class="edge">
+<title>ChatArea-&gt;AttachFile</title>
+<path fill="none" stroke="navy" d="M757.34,-388.05C757.34,-380.04 757.34,-371.34 757.34,-363.32"/>
+<polygon fill="navy" stroke="navy" points="760.84,-363.37 757.34,-353.37 753.84,-363.37 760.84,-363.37"/>
+</g>
+<!-- DisplayOwn -->
+<g id="node23" class="node">
+<title>DisplayOwn</title>
+<ellipse fill="lightblue" stroke="black" cx="474.34" cy="-18" rx="165.07" ry="18"/>
+<text text-anchor="middle" x="474.34" y="-13.8" font-family="Arial" font-size="14.00">Hiển thị Tin nhắn/Tệp của mình</text>
+</g>
+<!-- SendMessage&#45;&gt;DisplayOwn -->
+<g id="edge25" class="edge">
+<title>SendMessage-&gt;DisplayOwn</title>
+<path fill="none" stroke="navy" d="M551.97,-240.21C528.75,-214.69 496.36,-174.02 481.34,-131.83 471.58,-104.44 470.77,-70.95 471.82,-47.61"/>
+<polygon fill="navy" stroke="navy" points="475.3,-48.12 472.41,-37.92 468.31,-47.69 475.3,-48.12"/>
+</g>
+<!-- CheckFileSize -->
+<g id="node20" class="node">
+<title>CheckFileSize</title>
+<polygon fill="lightyellow" stroke="black" points="757.34,-220.63 580.08,-202.63 757.34,-184.63 934.59,-202.63 757.34,-220.63"/>
+<text text-anchor="middle" x="757.34" y="-198.43" font-family="Arial" font-size="14.00">Kiểm tra Kích thước Tệp</text>
+</g>
+<!-- AttachFile&#45;&gt;CheckFileSize -->
+<g id="edge22" class="edge">
+<title>AttachFile-&gt;CheckFileSize</title>
+<path fill="none" stroke="navy" d="M757.34,-315.09C757.34,-293.84 757.34,-257.57 757.34,-232.2"/>
+<polygon fill="navy" stroke="navy" points="760.84,-232.24 757.34,-222.24 753.84,-232.24 760.84,-232.24"/>
+</g>
+<!-- FileSizeOK -->
+<g id="node21" class="node">
+<title>FileSizeOK</title>
+<ellipse fill="lightblue" stroke="black" cx="623.34" cy="-102.42" rx="133.45" ry="29.42"/>
+<text text-anchor="middle" x="623.34" y="-106.62" font-family="Arial" font-size="14.00">Gửi Tệp</text>
+<text text-anchor="middle" x="623.34" y="-89.82" font-family="Arial" font-size="14.00">(Bắt đầu, Phần, Kết thúc)</text>
+</g>
+<!-- CheckFileSize&#45;&gt;FileSizeOK -->
+<g id="edge23" class="edge">
+<title>CheckFileSize-&gt;FileSizeOK</title>
+<path fill="none" stroke="navy" d="M701.98,-189.85C686.63,-184.62 670.78,-177.17 658.33,-166.63 650.47,-159.98 644.05,-151.09 638.96,-142.08"/>
+<polygon fill="navy" stroke="navy" points="642.14,-140.62 634.46,-133.33 635.92,-143.82 642.14,-140.62"/>
+<text text-anchor="middle" x="725.33" y="-154.03" font-family="Times,serif" font-size="14.00">Kích thước &lt;= 100MB</text>
+</g>
+<!-- FileTooLarge -->
+<g id="node22" class="node">
+<title>FileTooLarge</title>
+<ellipse fill="salmon" stroke="black" cx="850.34" cy="-102.42" rx="75.68" ry="29.42"/>
+<text text-anchor="middle" x="850.34" y="-106.62" font-family="Arial" font-size="14.00">Hiển thị Lỗi</text>
+<text text-anchor="middle" x="850.34" y="-89.82" font-family="Arial" font-size="14.00">(Tệp quá lớn)</text>
+</g>
+<!-- CheckFileSize&#45;&gt;FileTooLarge -->
+<g id="edge24" class="edge">
+<title>CheckFileSize-&gt;FileTooLarge</title>
+<path fill="none" stroke="navy" d="M775.66,-186.08C782.35,-180.18 789.86,-173.27 796.34,-166.63 804.66,-158.1 813.24,-148.49 821.03,-139.39"/>
+<polygon fill="navy" stroke="navy" points="823.48,-141.92 827.26,-132.03 818.13,-137.4 823.48,-141.92"/>
+<text text-anchor="middle" x="874.92" y="-154.03" font-family="Times,serif" font-size="14.00">Kích thước &gt; 100MB</text>
+</g>
+<!-- FileSizeOK&#45;&gt;DisplayOwn -->
+<g id="edge26" class="edge">
+<title>FileSizeOK-&gt;DisplayOwn</title>
+<path fill="none" stroke="navy" d="M574.96,-74.66C555.6,-63.95 533.55,-51.75 515.03,-41.51"/>
+<polygon fill="navy" stroke="navy" points="516.92,-38.55 506.47,-36.78 513.53,-44.68 516.92,-38.55"/>
+</g>
+<!-- ReceiveData -->
+<g id="node25" class="node">
+<title>ReceiveData</title>
+<ellipse fill="lightblue" stroke="black" cx="1314.34" cy="-417.88" rx="74.9" ry="18"/>
+<text text-anchor="middle" x="1314.34" y="-413.68" font-family="Arial" font-size="14.00">Nhận Dữ liệu</text>
+</g>
+<!-- ListenThread&#45;&gt;ReceiveData -->
+<g id="edge28" class="edge">
+<title>ListenThread-&gt;ReceiveData</title>
+<path fill="none" stroke="navy" d="M911.64,-510.28C1006.59,-488.73 1162.74,-453.29 1250.07,-433.46"/>
+<polygon fill="navy" stroke="navy" points="1250.7,-436.91 1259.68,-431.29 1249.15,-430.09 1250.7,-436.91"/>
+</g>
+<!-- ParseJSON -->
+<g id="node26" class="node">
+<title>ParseJSON</title>
+<ellipse fill="lightblue" stroke="black" cx="1518.34" cy="-333.46" rx="82.95" ry="18"/>
+<text text-anchor="middle" x="1518.34" y="-329.26" font-family="Arial" font-size="14.00">Phân tích JSON</text>
+</g>
+<!-- ReceiveData&#45;&gt;ParseJSON -->
+<g id="edge29" class="edge">
+<title>ReceiveData-&gt;ParseJSON</title>
+<path fill="none" stroke="navy" d="M1351.28,-401.95C1384.51,-388.53 1433.56,-368.71 1469.92,-354.02"/>
+<polygon fill="navy" stroke="navy" points="1470.92,-357.39 1478.88,-350.4 1468.3,-350.9 1470.92,-357.39"/>
+</g>
+<!-- ProcessMessage -->
+<g id="node27" class="node">
+<title>ProcessMessage</title>
+<polygon fill="lightyellow" stroke="black" points="1586.34,-220.63 1441.69,-202.63 1586.34,-184.63 1730.99,-202.63 1586.34,-220.63"/>
+<text text-anchor="middle" x="1586.34" y="-198.43" font-family="Arial" font-size="14.00">Xử lý Loại Tin nhắn</text>
+</g>
+<!-- ParseJSON&#45;&gt;ProcessMessage -->
+<g id="edge30" class="edge">
+<title>ParseJSON-&gt;ProcessMessage</title>
+<path fill="none" stroke="navy" d="M1527.51,-315.09C1539.05,-293.21 1559,-255.42 1572.43,-229.98"/>
+<polygon fill="navy" stroke="navy" points="1575.46,-231.74 1577.03,-221.26 1569.27,-228.47 1575.46,-231.74"/>
+</g>
+<!-- PrivateMsg -->
+<g id="node28" class="node">
+<title>PrivateMsg</title>
+<ellipse fill="lightblue" stroke="black" cx="1067.34" cy="-102.42" rx="123.21" ry="18"/>
+<text text-anchor="middle" x="1067.34" y="-98.22" font-family="Arial" font-size="14.00">Hiển thị Tin nhắn Riêng</text>
+</g>
+<!-- ProcessMessage&#45;&gt;PrivateMsg -->
+<g id="edge31" class="edge">
+<title>ProcessMessage-&gt;PrivateMsg</title>
+<path fill="none" stroke="navy" d="M1520.36,-192.34C1475.54,-185.79 1414.98,-176.46 1361.84,-166.63 1289.21,-153.2 1271.55,-147.34 1199.34,-131.83 1181.96,-128.1 1163.29,-124.09 1145.63,-120.28"/>
+<polygon fill="navy" stroke="navy" points="1146.48,-116.89 1135.96,-118.2 1145,-123.73 1146.48,-116.89"/>
+<text text-anchor="middle" x="1405.59" y="-154.03" font-family="Times,serif" font-size="14.00">Tin nhắn riêng</text>
+</g>
+<!-- GroupMsg -->
+<g id="node29" class="node">
+<title>GroupMsg</title>
+<ellipse fill="lightblue" stroke="black" cx="1332.34" cy="-102.42" rx="123.74" ry="18"/>
+<text text-anchor="middle" x="1332.34" y="-98.22" font-family="Arial" font-size="14.00">Hiển thị Tin nhắn Nhóm</text>
+</g>
+<!-- ProcessMessage&#45;&gt;GroupMsg -->
+<g id="edge32" class="edge">
+<title>ProcessMessage-&gt;GroupMsg</title>
+<path fill="none" stroke="navy" d="M1551.08,-188.66C1533.45,-182.13 1511.82,-174.04 1492.5,-166.63 1456.18,-152.69 1415.39,-136.58 1384.06,-124.12"/>
+<polygon fill="navy" stroke="navy" points="1385.39,-120.88 1374.81,-120.43 1382.8,-127.38 1385.39,-120.88"/>
+<text text-anchor="middle" x="1537.42" y="-154.03" font-family="Times,serif" font-size="14.00">Tin nhắn nhóm</text>
+</g>
+<!-- FileStart -->
+<g id="node30" class="node">
+<title>FileStart</title>
+<ellipse fill="lightblue" stroke="black" cx="1586.34" cy="-102.42" rx="112.48" ry="18"/>
+<text text-anchor="middle" x="1586.34" y="-98.22" font-family="Arial" font-size="14.00">Khởi tạo Chuyển Tệp</text>
+</g>
+<!-- ProcessMessage&#45;&gt;FileStart -->
+<g id="edge33" class="edge">
+<title>ProcessMessage-&gt;FileStart</title>
+<path fill="none" stroke="navy" d="M1586.34,-184.52C1586.34,-169.97 1586.34,-148.76 1586.34,-131.69"/>
+<polygon fill="navy" stroke="navy" points="1589.84,-132.17 1586.34,-122.17 1582.84,-132.17 1589.84,-132.17"/>
+<text text-anchor="middle" x="1625.81" y="-154.03" font-family="Times,serif" font-size="14.00">Tệp bắt đầu</text>
+</g>
+<!-- FileChunk -->
+<g id="node31" class="node">
+<title>FileChunk</title>
+<ellipse fill="lightblue" stroke="black" cx="1802.34" cy="-102.42" rx="85.63" ry="18"/>
+<text text-anchor="middle" x="1802.34" y="-98.22" font-family="Arial" font-size="14.00">Thêm Phần Tệp</text>
+</g>
+<!-- ProcessMessage&#45;&gt;FileChunk -->
+<g id="edge34" class="edge">
+<title>ProcessMessage-&gt;FileChunk</title>
+<path fill="none" stroke="navy" d="M1618.8,-188.33C1634.19,-181.93 1652.78,-174.05 1669.34,-166.63 1699.68,-153.03 1733.53,-136.93 1759.48,-124.38"/>
+<polygon fill="navy" stroke="navy" points="1760.9,-127.58 1768.37,-120.07 1757.84,-121.29 1760.9,-127.58"/>
+<text text-anchor="middle" x="1730.99" y="-154.03" font-family="Times,serif" font-size="14.00">Phần tệp</text>
+</g>
+<!-- FileEnd -->
+<g id="node32" class="node">
+<title>FileEnd</title>
+<ellipse fill="lightblue" stroke="black" cx="1997.34" cy="-102.42" rx="91.09" ry="29.42"/>
+<text text-anchor="middle" x="1997.34" y="-106.62" font-family="Arial" font-size="14.00">Tái tạo Tệp</text>
+<text text-anchor="middle" x="1997.34" y="-89.82" font-family="Arial" font-size="14.00">Hiển thị Nút Lưu</text>
+</g>
+<!-- ProcessMessage&#45;&gt;FileEnd -->
+<g id="edge35" class="edge">
+<title>ProcessMessage-&gt;FileEnd</title>
+<path fill="none" stroke="navy" d="M1643.11,-191.28C1677.92,-184.72 1723.33,-175.77 1763.34,-166.63 1823.32,-152.92 1837.96,-147.97 1897.34,-131.83 1904.47,-129.89 1911.89,-127.84 1919.31,-125.77"/>
+<polygon fill="navy" stroke="navy" points="1920.01,-129.21 1928.7,-123.14 1918.12,-122.47 1920.01,-129.21"/>
+<text text-anchor="middle" x="1869.84" y="-154.03" font-family="Times,serif" font-size="14.00">Tệp kết thúc</text>
+</g>
+<!-- Other -->
+<g id="node33" class="node">
+<title>Other</title>
+<ellipse fill="lightblue" stroke="black" cx="2211.34" cy="-102.42" rx="105.38" ry="29.42"/>
+<text text-anchor="middle" x="2211.34" y="-106.62" font-family="Arial" font-size="14.00">Xử lý Khác</text>
+<text text-anchor="middle" x="2211.34" y="-89.82" font-family="Arial" font-size="14.00">(Gõ chữ, Trạng thái)</text>
+</g>
+<!-- ProcessMessage&#45;&gt;Other -->
+<g id="edge36" class="edge">
+<title>ProcessMessage-&gt;Other</title>
+<path fill="none" stroke="navy" d="M1669.9,-194.55C1736.11,-188.49 1830.87,-178.82 1913.34,-166.63 1995.67,-154.46 2016.04,-149.64 2097.34,-131.83 2106.05,-129.92 2115.11,-127.84 2124.15,-125.69"/>
+<polygon fill="navy" stroke="navy" points="2124.76,-129.15 2133.66,-123.41 2123.12,-122.34 2124.76,-129.15"/>
+<text text-anchor="middle" x="2042.19" y="-154.03" font-family="Times,serif" font-size="14.00">Loại khác</text>
+</g>
+</g>
+</svg>

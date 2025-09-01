@@ -1,0 +1,85 @@
+http://dreampuf.github.io/GraphvizOnline/
+
+digraph ChatApplication {
+    rankdir=TB;
+    node [style=filled, fillcolor=lightblue, fontname="Arial"];
+    edge [color=navy];
+
+    // Khởi tạo
+    Start [shape=oval, label="Bắt đầu", fillcolor=lightgreen];
+    InitClient [label="Khởi tạo ChatClient\n(Tạo GUI, Thiết lập Styles)"];
+    ShowLogin [label="Hiển thị Màn hình Đăng nhập\n(Nhập Tên, Nút Đăng nhập/Đăng ký)"];
+
+    Start -> InitClient -> ShowLogin;
+
+    // Đăng nhập/Đăng ký
+    UserAction [label="Người dùng chọn hành động", shape=diamond, fillcolor=lightyellow];
+    Login [label="Nhấn Đăng nhập\nNhập Tên người dùng"];
+    Register [label="Nhấn Đăng ký\nNhập Tên người dùng"];
+    ConnectServer [label="Kết nối đến Server"];
+    SendLogin [label="Gửi Yêu cầu Đăng nhập"];
+    SendRegister [label="Gửi Yêu cầu Đăng ký"];
+    ReceiveResponse [label="Nhận Phản hồi", shape=diamond, fillcolor=lightyellow];
+    Success [label="Thành công", fillcolor=lightgreen];
+    Failure [label="Thất bại\nHiển thị Lỗi", fillcolor=salmon];
+    ShowMain [label="Hiển thị Giao diện Chính\n(Sidebar, Khu vực Chat)"];
+
+    ShowLogin -> UserAction;
+    UserAction -> Login [label="Đăng nhập"];
+    UserAction -> Register [label="Đăng ký"];
+    Login -> ConnectServer;
+    Register -> ConnectServer;
+    ConnectServer -> SendLogin [label="Nếu Đăng nhập"];
+    ConnectServer -> SendRegister [label="Nếu Đăng ký"];
+    SendLogin -> ReceiveResponse;
+    SendRegister -> ReceiveResponse;
+    ReceiveResponse -> Success [label="Thành công"];
+    ReceiveResponse -> Failure [label="Thất bại"];
+    Success -> ShowMain;
+    Failure -> ShowLogin [label="Thử lại"];
+
+    // Giao diện Chính
+    UserSelect [label="Chọn Hành động", shape=diamond, fillcolor=lightyellow];
+    ContactsTab [label="Tab Danh bạ\n(Thêm/Xóa Bạn, Mở Chat)"];
+    GroupsTab [label="Tab Nhóm\n(Tạo/Tham gia/Rời Nhóm, Mở Chat)"];
+    ChatArea [label="Khu vực Chat\n(Gửi Tin nhắn/Tệp)"];
+    SendMessage [label="Gửi Tin nhắn\n(Riêng/Nhóm)"];
+    AttachFile [label="Đính kèm Tệp"];
+    CheckFileSize [label="Kiểm tra Kích thước Tệp", shape=diamond, fillcolor=lightyellow];
+    FileSizeOK [label="Gửi Tệp\n(Bắt đầu, Phần, Kết thúc)"];
+    FileTooLarge [label="Hiển thị Lỗi\n(Tệp quá lớn)", fillcolor=salmon];
+    DisplayOwn [label="Hiển thị Tin nhắn/Tệp của mình"];
+
+    ShowMain -> UserSelect;
+    UserSelect -> ContactsTab [label="Danh bạ"];
+    UserSelect -> GroupsTab [label="Nhóm"];
+    UserSelect -> ChatArea [label="Chat"];
+    ChatArea -> SendMessage;
+    ChatArea -> AttachFile;
+    AttachFile -> CheckFileSize;
+    CheckFileSize -> FileSizeOK [label="Kích thước <= 100MB"];
+    CheckFileSize -> FileTooLarge [label="Kích thước > 100MB"];
+    SendMessage -> DisplayOwn;
+    FileSizeOK -> DisplayOwn;
+
+    // Nhận Tin nhắn/Tệp
+    ListenThread [label="Lắng nghe Tin nhắn\n(Luồng nền)"];
+    ReceiveData [label="Nhận Dữ liệu"];
+    ParseJSON [label="Phân tích JSON"];
+    ProcessMessage [label="Xử lý Loại Tin nhắn", shape=diamond, fillcolor=lightyellow];
+    PrivateMsg [label="Hiển thị Tin nhắn Riêng"];
+    GroupMsg [label="Hiển thị Tin nhắn Nhóm"];
+    FileStart [label="Khởi tạo Chuyển Tệp"];
+    FileChunk [label="Thêm Phần Tệp"];
+    FileEnd [label="Tái tạo Tệp\nHiển thị Nút Lưu"];
+    Other [label="Xử lý Khác\n(Gõ chữ, Trạng thái)"];
+
+    ShowMain -> ListenThread;
+    ListenThread -> ReceiveData -> ParseJSON -> ProcessMessage;
+    ProcessMessage -> PrivateMsg [label="Tin nhắn riêng"];
+    ProcessMessage -> GroupMsg [label="Tin nhắn nhóm"];
+    ProcessMessage -> FileStart [label="Tệp bắt đầu"];
+    ProcessMessage -> FileChunk [label="Phần tệp"];
+    ProcessMessage -> FileEnd [label="Tệp kết thúc"];
+    ProcessMessage -> Other [label="Loại khác"];
+}
